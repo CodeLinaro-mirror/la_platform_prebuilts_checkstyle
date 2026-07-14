@@ -217,3 +217,7 @@
   <property name="offCommentFormat" value="CHECKSTYLE:OFF Generated code"/>
   <property name="onCommentFormat" value="CHECKSTYLE:ON Generated code"/>
 </module>
+<module name="SuppressionCommentFilter">
+  <property name="offCommentFormat" value="CHECKSTYLE:OFF Unsupported app usage"/>
+  <property name="onCommentFormat" value="CHECKSTYLE:ON Unsupported app usage"/>
+</module>
